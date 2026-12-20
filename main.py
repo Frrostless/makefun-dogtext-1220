@@ -6,12 +6,16 @@ prints it. The line was picked from an 18-candidate pool across five
 premise clusters (cover-up already executed, misread institution,
 named second actor, negotiation with a deadline, informant with a
 price); five finalists are committed as successive revisions,
-champion last. This revision: 5 of 5, champion, grandma's cheese.
+champion last. This revision: 6, final-window orthogonal draft.
+The round-2 line (grandma's cheese) landed screened at 57.78%, so
+this revision switches to the cover-up-already-executed cluster:
+meatball, five-second rule, credit demanded. Dual-judge prescreen
+beat the incumbent 3-1, control pair passing 4-0.
 """
 
 import os
 
-LINE = "grandma gave me cheese 3 times today and said don't tell you. this is me not telling you. I just need more cheese for silence."
+LINE = "dad dropped a meatball at 6:12 and said five-second rule. I ate it in two. we agreed this never happened, but I wanted credit."
 
 
 def main() -> None:
