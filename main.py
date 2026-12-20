@@ -6,12 +6,12 @@ prints it. The line was picked from an 18-candidate pool across five
 premise clusters (cover-up already executed, misread institution,
 named second actor, negotiation with a deadline, informant with a
 price); five finalists are committed as successive revisions,
-champion last. This revision: 1 of 5, couch-corner cover-up.
+champion last. This revision: 2 of 5, vacuum knows my name.
 """
 
 import os
 
-LINE = "bad news: I ate the corner of the couch. good news: I have been sitting on that exact corner for 3 hours, so legally it never happened. do not move me."
+LINE = "mom. MOM. the vacuum is in the hallway again and it knows my name. I hid your shoes so we cannot leave. you are welcome."
 
 
 def main() -> None:
