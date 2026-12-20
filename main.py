@@ -6,12 +6,12 @@ prints it. The line was picked from an 18-candidate pool across five
 premise clusters (cover-up already executed, misread institution,
 named second actor, negotiation with a deadline, informant with a
 price); five finalists are committed as successive revisions,
-champion last. This revision: 4 of 5, remote-for-chicken-skin trade.
+champion last. This revision: 5 of 5, champion, grandma's cheese.
 """
 
 import os
 
-LINE = "I will trade you: the remote, unchewed (mostly), for the chicken skin in the trash. you have 10 minutes before I accept my own offer."
+LINE = "grandma gave me cheese 3 times today and said don't tell you. this is me not telling you. I just need more cheese for silence."
 
 
 def main() -> None:
