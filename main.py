@@ -6,12 +6,12 @@ prints it. The line was picked from an 18-candidate pool across five
 premise clusters (cover-up already executed, misread institution,
 named second actor, negotiation with a deadline, informant with a
 price); five finalists are committed as successive revisions,
-champion last. This revision: 3 of 5, mailman, 214 barks, never lost.
+champion last. This revision: 4 of 5, remote-for-chicken-skin trade.
 """
 
 import os
 
-LINE = "the mailman came at 9:04. I barked 214 times and he left. I have technically never lost. also your slipper is in the yard now, sorry."
+LINE = "I will trade you: the remote, unchewed (mostly), for the chicken skin in the trash. you have 10 minutes before I accept my own offer."
 
 
 def main() -> None:
