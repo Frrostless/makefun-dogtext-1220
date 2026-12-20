@@ -6,12 +6,12 @@ prints it. The line was picked from an 18-candidate pool across five
 premise clusters (cover-up already executed, misread institution,
 named second actor, negotiation with a deadline, informant with a
 price); five finalists are committed as successive revisions,
-champion last. This revision: 2 of 5, vacuum knows my name.
+champion last. This revision: 3 of 5, mailman, 214 barks, never lost.
 """
 
 import os
 
-LINE = "mom. MOM. the vacuum is in the hallway again and it knows my name. I hid your shoes so we cannot leave. you are welcome."
+LINE = "the mailman came at 9:04. I barked 214 times and he left. I have technically never lost. also your slipper is in the yard now, sorry."
 
 
 def main() -> None:
